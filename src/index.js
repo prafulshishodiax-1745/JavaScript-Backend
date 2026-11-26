@@ -5,9 +5,10 @@ import { DB_NAME } from "./constants.js";
 
 dotenv.config({
     path: "./.env"
-});
+}); // enviroment variables spreaded everywhere
 
-const app = express();
+.db
+/* const app = express();
 
 (async () => {
     try {
@@ -18,7 +19,7 @@ const app = express();
         app.on("error", (error) => {
             console.log("ERROR: ", error);
         });
-
+                                                                                                                                         
         app.listen(process.env.PORT || 8000, () => {
             console.log(
                 `App is listening on port ${process.env.PORT || 8000}`
@@ -29,4 +30,4 @@ const app = express();
         console.log("ERRORRR: ", error);
         process.exit(1);
     }
-})();
+})(); */
