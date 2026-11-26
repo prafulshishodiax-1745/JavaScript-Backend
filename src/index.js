@@ -3,11 +3,28 @@ import express from "express";
 import dotenv from "dotenv";
 import { DB_NAME } from "./constants.js";
 
+import connectDB from "./db/database.js";   
+
 dotenv.config({
     path: "./.env"
 }); // enviroment variables spreaded everywhere
 
-.db
+.dbConnect()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* const app = express();
 
 (async () => {
